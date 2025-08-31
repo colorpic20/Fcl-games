@@ -1,0 +1,91 @@
+BoxLayout:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    Label:
+        text: "Cricket Game"
+        font_size: 32
+        size_hint_y: None
+        height: 50
+
+    # Team Player Inputs
+    BoxLayout:
+        orientation: 'vertical'
+        spacing: 5
+
+        BoxLayout:
+            orientation: 'horizontal'
+            spacing: 5
+            Label:
+                text: "Team 1 Player Names:"
+                size_hint_x: 0.4
+            TextInput:
+                id: team1_player1
+                multiline: False
+            TextInput:
+                id: team1_player2
+                multiline: False
+            TextInput:
+                id: team1_player3
+                multiline: False
+            TextInput:
+                id: team1_player4
+                multiline: False
+
+        BoxLayout:
+            orientation: 'horizontal'
+            spacing: 5
+            Label:
+                text: "Team 2 Player Names:"
+                size_hint_x: 0.4
+            TextInput:
+                id: team2_player1
+                multiline: False
+            TextInput:
+                id: team2_player2
+                multiline: False
+            TextInput:
+                id: team2_player3
+                multiline: False
+            TextInput:
+                id: team2_player4
+                multiline: False
+
+    # Overs & Wickets
+    BoxLayout:
+        orientation: 'horizontal'
+        spacing: 5
+        Label:
+            text: "Overs:"
+        TextInput:
+            id: overs_input
+            multiline: False
+            size_hint_x: 0.2
+        Label:
+            text: "Wickets:"
+        TextInput:
+            id: wickets_input
+            multiline: False
+            size_hint_x: 0.2
+
+    # Buttons
+    BoxLayout:
+        orientation: 'horizontal'
+        spacing: 10
+        size_hint_y: None
+        height: 50
+        Button:
+            text: "Start Match"
+            on_press: app.start_match()
+        Button:
+            text: "Play Over"
+            on_press: app.play_over()
+
+    # Score Summary
+    Label:
+        id: score_summary
+        text: "Score Summary will appear here"
+        font_size: 20
+        valign: "top"
+        halign: "left"
